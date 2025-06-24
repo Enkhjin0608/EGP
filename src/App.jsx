@@ -12,7 +12,7 @@ const App = () => {
             <h2 style={{fontSize: 16}}>23/06/2025</h2>
           </div>
           <VimeoPlayer/>
-          <div className="box" style={{marginLeft: '30px', marginTop: '-60px'}}>
+          <div className="box" style={{marginLeft: '30px'}}>
             <h2 style={{fontSize: 24}}>Name of the songs:</h2>
             <div className='row'>
               <p style={{fontWeight: 800}}>Ascention</p> <p>‎‎ -‎ ‎ </p> <p>Adturnup</p> <p style={{fontWeight: 800, marginLeft: 15, color: '#9AA6FF'}}>5:31</p>
